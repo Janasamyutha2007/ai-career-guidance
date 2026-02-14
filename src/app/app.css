@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    font-family: Inter, system-ui;
+}
+
+/* Background */
+
+.page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6366f1, #9333ea);
+    padding: 40px;
+    color: white;
+}
+
+/* Intro */
+
+.center {
+    text-align: center;
+}
+
+.how {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.how div {
+    background: white;
+    color: black;
+    padding: 25px;
+    border-radius: 14px;
+    width: 220px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+}
+
+/* Buttons */
+
+button {
+    padding: 14px 35px;
+    border: none;
+    border-radius: 12px;
+    background: #22d3ee;
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Form */
+
+.form-card {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    color: black;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .2);
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+label {
+    margin-top: 18px;
+    display: block;
+    font-weight: 600;
+}
+
+/* Loading */
+
+.loading {
+    text-align: center;
+}
+
+.progress {
+    background: white;
+    height: 8px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.bar {
+    height: 100%;
+    background: #22d3ee;
+}
+
+/* Results */
+
+.results-wrapper {
+    max-width: 900px;
+    margin: auto;
+}
+
+.summary-card {
+    background: white;
+    color: black;
+    padding: 30px;
+    border-radius: 18px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+}
+
+/* Timeline */
+
+.timeline h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.timeline-item {
+    margin-bottom: 25px;
+}
+
+.timeline-content {
+    background: white;
+    color: black;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+}
+
+/* Task Groups */
+
+.task-group {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.tech {
+    background: #e0f2fe;
+}
+
+.career {
+    background: #f3e8ff;
+}
+
+.personal {
+    background: #dcfce7;
+}
+
+/* Errors */
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
